@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admission - Sunbeam Infotech</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f3f6fc;
+        }
+
+        /* Header */
+
+        header {
+            background-color: #15365b;
+            color: white;
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 18px;
+        }
+
+        nav a:hover {
+            color: #ffc107;
+        }
+
+        /* Banner */
+
+        .banner {
+            background: linear-gradient(rgba(21,54,91,0.85),
+                        rgba(21,54,91,0.85)),
+                        url("https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=1500");
+
+            background-position: center;
+            background-size: cover;
+            padding: 70px 20px;
+            text-align: center;
+            color: white;
+        }
+
+        .banner h1 {
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        /* Admission Section */
+
+        .admission-section {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            padding: 50px 8%;
+            flex-wrap: wrap;
+        }
+
+        .admission-info {
+            flex: 1;
+            min-width: 280px;
+        }
+
+        .admission-info h2 {
+            color: #15365b;
+            margin-bottom: 20px;
+        }
+
+        .admission-info p {
+            color: #555;
+            line-height: 1.8;
+            margin-bottom: 20px;
+        }
+
+        .admission-info ul {
+            margin-left: 20px;
+            line-height: 2;
+            color: #555;
+        }
+
+        /* Form */
+
+        .form-container {
+            background-color: white;
+            padding: 30px;
+            width: 450px;
+            max-width: 100%;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.12);
+        }
+
+        .form-container h2 {
+            color: #15365b;
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            outline: none;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            border-color: #15365b;
+        }
+
+        .submit-btn {
+            width: 100%;
+            background-color: #15365b;
+            color: white;
+            padding: 13px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .submit-btn:hover {
+            background-color: #ffc107;
+            color: #15365b;
+        }
+
+        /* Footer */
+
+        footer {
+            background-color: #102b49;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 30px;
+        }
+
+        @media(max-width: 768px) {
+
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav {
+                text-align: center;
+                line-height: 2.5;
+            }
+
+            .admission-section {
+                flex-direction: column;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header>
+
+        <h2>Sunbeam Infotech</h2>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="courses.html">Courses</a>
+            <a href="admission.html">Admission</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html">Login</a>
+        </nav>
+
+    </header>
+
+
+    <!-- Banner -->
+
+    <section class="banner">
+
+        <h1>Admission Open</h1>
+
+        <p>Take the First Step Towards Your IT Career</p>
+
+    </section>
+
+
+    <!-- Admission Section -->
+
+    <section class="admission-section">
+
+        <!-- Information -->
+
+        <div class="admission-info">
+
+            <h2>Start Your Learning Journey</h2>
+
+            <p>
+                Join our learning programmes and develop
+                practical technical skills to prepare
+                yourself for the IT industry.
+            </p>
+
+            <h3>Why Apply?</h3>
+
+            <ul>
+                <li>Industry-oriented training</li>
+                <li>Practical learning experience</li>
+                <li>Technical skill development</li>
+                <li>Project-based learning</li>
+                <li>Career preparation</li>
+            </ul>
+
+        </div>
+
+
+        <!-- Admission Form -->
+
+        <div class="form-container">
+
+            <h2>Admission Enquiry Form</h2>
+
+            <form>
+
+                <div class="form-group">
+                    <label>Full Name</label>
+                    <input type="text" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Mobile Number</label>
+                    <input type="tel" placeholder="Enter your mobile number" required>
+                </div>
+
+                <div class="form-group">
+                    <label>Select Course</label>
+
+                    <select required>
+                        <option value="">Choose a course</option>
+                        <option>PGCP-AC</option>
+                        <option>PGCP-BDA</option>
+                        <option>PGCP-ESD</option>
+                        <option>Java Programming</option>
+                        <option>Python Programming</option>
+                        <option>Artificial Intelligence</option>
+                        <option>Web Development</option>
+                    </select>
+
+                </div>
+
+                <div class="form-group">
+                    <label>Qualification</label>
+
+                    <select required>
+                        <option value="">Select Qualification</option>
+                        <option>Diploma</option>
+                        <option>Graduate</option>
+                        <option>Post Graduate</option>
+                        <option>Other</option>
+                    </select>
+
+                </div>
+
+                <div class="form-group">
+                    <label>Message</label>
+                    <textarea rows="4" placeholder="Write your message"></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">
+                    Submit Application
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <h3>Sunbeam Institute of Information Technology</h3>
+
+        <p>Pune, Maharashtra, India</p>
+
+        <p>© 2026 Sunbeam Infotech. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+
+</html>

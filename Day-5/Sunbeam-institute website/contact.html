@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Us - Sunbeam Infotech</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f3f6fc;
+        }
+
+        /* Header */
+
+        header {
+            background-color: #15365b;
+            color: white;
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 18px;
+        }
+
+        nav a:hover {
+            color: #ffc107;
+        }
+
+        /* Banner */
+
+        .banner {
+            background-color: #15365b;
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .banner h1 {
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        /* Contact Information */
+
+        .contact-info {
+            padding: 50px 8%;
+            text-align: center;
+        }
+
+        .contact-info h2 {
+            color: #15365b;
+            margin-bottom: 30px;
+        }
+
+        .info-container {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .info-card {
+            background-color: white;
+            width: 280px;
+            padding: 30px 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .info-card .icon {
+            font-size: 35px;
+            margin-bottom: 15px;
+        }
+
+        .info-card h3 {
+            color: #15365b;
+            margin-bottom: 12px;
+        }
+
+        .info-card p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* Contact Form */
+
+        .contact-section {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            padding: 50px 8%;
+            background-color: white;
+            flex-wrap: wrap;
+        }
+
+        .contact-text {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        .contact-text h2 {
+            color: #15365b;
+            margin-bottom: 20px;
+        }
+
+        .contact-text p {
+            color: #666;
+            line-height: 1.8;
+        }
+
+        .contact-form {
+            background-color: #f3f6fc;
+            width: 450px;
+            max-width: 100%;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+        }
+
+        .contact-form h2 {
+            color: #15365b;
+            text-align: center;
+            margin-bottom: 25px;
+        }
+
+        .form-group {
+            margin-bottom: 18px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        .contact-form button {
+            width: 100%;
+            padding: 13px;
+            background-color: #15365b;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .contact-form button:hover {
+            background-color: #ffc107;
+            color: #15365b;
+        }
+
+        /* Map */
+
+        .map-section {
+            padding: 40px 8%;
+            text-align: center;
+        }
+
+        .map-section h2 {
+            color: #15365b;
+            margin-bottom: 25px;
+        }
+
+        .map-section iframe {
+            width: 100%;
+            height: 350px;
+            border: 0;
+            border-radius: 10px;
+        }
+
+        /* Footer */
+
+        footer {
+            background-color: #102b49;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        footer p {
+            margin-top: 10px;
+        }
+
+        /* Responsive */
+
+        @media(max-width: 768px) {
+
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav {
+                text-align: center;
+                line-height: 2.5;
+            }
+
+            .contact-section {
+                flex-direction: column;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header>
+
+        <h2>Sunbeam Infotech</h2>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="courses.html">Courses</a>
+            <a href="admission.html">Admission</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html">Login</a>
+        </nav>
+
+    </header>
+
+
+    <!-- Banner -->
+
+    <section class="banner">
+
+        <h1>Contact Us</h1>
+
+        <p>We Would Love to Hear From You!</p>
+
+    </section>
+
+
+    <!-- Contact Information -->
+
+    <section class="contact-info">
+
+        <h2>Get In Touch</h2>
+
+        <div class="info-container">
+
+            <div class="info-card">
+
+                <div class="icon">📍</div>
+
+                <h3>Our Location</h3>
+
+                <p>Pune, Maharashtra, India</p>
+
+            </div>
+
+
+            <div class="info-card">
+
+                <div class="icon">📞</div>
+
+                <h3>Phone Number</h3>
+
+                <p>+91 9876543210</p>
+
+            </div>
+
+
+            <div class="info-card">
+
+                <div class="icon">✉️</div>
+
+                <h3>Email Address</h3>
+
+                <p>info@example.com</p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact Form -->
+
+    <section class="contact-section">
+
+        <div class="contact-text">
+
+            <h2>Let's Connect!</h2>
+
+            <p>
+                Have questions about our courses or admission process?
+
+                Send us a message using the contact form.
+                Our team will get back to you.
+            </p>
+
+        </div>
+
+
+        <div class="contact-form">
+
+            <h2>Send Us a Message</h2>
+
+            <form>
+
+                <div class="form-group">
+
+                    <label>Full Name</label>
+
+                    <input type="text"
+                           placeholder="Enter your name"
+                           required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Email Address</label>
+
+                    <input type="email"
+                           placeholder="Enter your email"
+                           required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Subject</label>
+
+                    <input type="text"
+                           placeholder="Enter subject"
+                           required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Message</label>
+
+                    <textarea rows="5"
+                              placeholder="Write your message"
+                              required></textarea>
+
+                </div>
+
+
+                <button type="submit">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- Map Section -->
+
+    <section class="map-section">
+
+        <h2>Find Us</h2>
+
+        <iframe
+            src="https://www.google.com/maps?q=Pune,Maharashtra&output=embed"
+            loading="lazy">
+        </iframe>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <h3>Sunbeam Institute of Information Technology</h3>
+
+        <p>Pune, Maharashtra, India</p>
+
+        <p>© 2026 Sunbeam Infotech. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+
+</html>

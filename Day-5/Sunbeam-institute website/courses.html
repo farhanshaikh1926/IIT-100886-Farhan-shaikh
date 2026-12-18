@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses - Sunbeam Infotech</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f3f6fc;
+        }
+
+        /* Header */
+
+        header {
+            background-color: #15365b;
+            color: white;
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 18px;
+        }
+
+        nav a:hover {
+            color: #ffc107;
+        }
+
+        /* Banner */
+
+        .banner {
+            background-color: #15365b;
+            color: white;
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        .banner h1 {
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        /* Courses */
+
+        .courses {
+            padding: 50px 8%;
+            text-align: center;
+        }
+
+        .courses h2 {
+            color: #15365b;
+            margin-bottom: 30px;
+        }
+
+        .course-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .course-card {
+            background-color: white;
+            width: 280px;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            border-top: 4px solid #ffc107;
+        }
+
+        .course-card h3 {
+            color: #15365b;
+            margin-bottom: 15px;
+        }
+
+        .course-card p {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .course-card a {
+            display: inline-block;
+            background-color: #15365b;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .course-card a:hover {
+            background-color: #ffc107;
+            color: #15365b;
+        }
+
+        /* Footer */
+
+        footer {
+            background-color: #102b49;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin-top: 30px;
+        }
+
+        @media(max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav {
+                text-align: center;
+                line-height: 2.5;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header>
+        <h2>Sunbeam Infotech</h2>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="courses.html">Courses</a>
+            <a href="admission.html">Admission</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html">Login</a>
+        </nav>
+    </header>
+
+
+    <!-- Banner -->
+
+    <section class="banner">
+        <h1>Our Courses</h1>
+        <p>Learn New Technologies and Build Your IT Career</p>
+    </section>
+
+
+    <!-- CDAC Courses -->
+
+    <section class="courses">
+
+        <h2>C-DAC Programmes</h2>
+
+        <div class="course-container">
+
+            <div class="course-card">
+                <h3>PGCP-AC</h3>
+                <p>Post Graduate Certificate Programme in Advanced Computing.</p>
+                <a href="admission.html">Enquire Now</a>
+            </div>
+
+            <div class="course-card">
+                <h3>PGCP-BDA</h3>
+                <p>Learn Big Data Analytics and work with large datasets.</p>
+                <a href="admission.html">Enquire Now</a>
+            </div>
+
+            <div class="course-card">
+                <h3>PGCP-ESD</h3>
+                <p>Explore Embedded Systems Design and hardware technologies.</p>
+                <a href="admission.html">Enquire Now</a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Certified Courses -->
+
+    <section class="courses">
+
+        <h2>Certified Courses</h2>
+
+        <div class="course-container">
+
+            <div class="course-card">
+                <h3>Java Programming</h3>
+                <p>Learn Core Java, OOP concepts and application development.</p>
+                <a href="admission.html">Enquire Now</a>
+            </div>
+
+            <div class="course-card">
+                <h3>Python Programming</h3>
+                <p>Learn Python programming and develop problem-solving skills.</p>
+                <a href="admission.html">Enquire Now</a>
+            </div>
+
+            <div class="course-card">
+                <h3>Artificial Intelligence</h3>
+                <p>Explore AI concepts, machine learning and modern technologies.</p>
+                <a href="admission.html">Enquire Now</a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Internship Courses -->
+
+    <section class="courses">
+
+        <h2>Internship Programmes</h2>
+
+        <div class="course-container">
+
+            <div class="course-card">
+                <h3>Web Development</h3>
+                <p>Learn HTML, CSS, JavaScript and modern web development.</p>
+                <a href="admission.html">Enquire Now</a>
+            </div>
+
+            <div class="course-card">
+                <h3>Generative AI</h3>
+                <p>Explore generative AI concepts and practical applications.</p>
+                <a href="admission.html">Enquire Now</a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer>
+        <h3>Sunbeam Institute of Information Technology</h3>
+        <p>Pune, Maharashtra, India</p>
+        <p>© 2026 Sunbeam Infotech. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,1 @@
+console.log(student.find((e) => e.id === 3))

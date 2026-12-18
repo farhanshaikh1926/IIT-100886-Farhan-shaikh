@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>About Us - Sunbeam Institute</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f3f6fc;
+        }
+
+        /* Header */
+
+        header {
+            background-color: #15365b;
+            color: white;
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-icon {
+            background-color: #ffc107;
+            color: #15365b;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 18px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #ffc107;
+        }
+
+        /* About Banner */
+
+        .about-banner {
+            background: linear-gradient(rgba(10,35,65,0.8),
+            rgba(10,35,65,0.8)),
+            url("https://images.unsplash.com/photo-1562774053-701939374585?w=1600")
+            center/cover;
+
+            height: 280px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+        }
+
+        .about-banner h1 {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        .about-banner p {
+            font-size: 17px;
+        }
+
+        /* About Section */
+
+        .about-section {
+            padding: 60px 10%;
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            background-color: white;
+        }
+
+        .about-content {
+            flex: 1;
+        }
+
+        .about-content h2 {
+            color: #15365b;
+            margin-bottom: 20px;
+        }
+
+        .about-content p {
+            color: #555;
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+
+        .about-image {
+            flex: 1;
+        }
+
+        .about-image img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        /* Vision Mission */
+
+        .vision-mission {
+            padding: 55px 8%;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .vm-card {
+            background-color: white;
+            padding: 30px;
+            width: 45%;
+            min-width: 260px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+            border-top: 4px solid #ffc107;
+        }
+
+        .vm-card h2 {
+            color: #15365b;
+            margin-bottom: 15px;
+        }
+
+        .vm-card p {
+            color: #666;
+            line-height: 1.7;
+        }
+
+        /* Why Choose Us */
+
+        .choose-section {
+            background-color: white;
+            padding: 55px 8%;
+            text-align: center;
+        }
+
+        .choose-section h2 {
+            color: #15365b;
+            margin-bottom: 35px;
+        }
+
+        .choose-container {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            flex-wrap: wrap;
+        }
+
+        .choose-card {
+            background-color: #f3f6fc;
+            padding: 25px;
+            width: 22%;
+            min-width: 200px;
+            border-radius: 8px;
+        }
+
+        .choose-card h3 {
+            color: #15365b;
+            margin-bottom: 12px;
+        }
+
+        .choose-card p {
+            color: #666;
+            line-height: 1.6;
+            font-size: 14px;
+        }
+
+        .choose-card .icon {
+            font-size: 35px;
+            margin-bottom: 15px;
+        }
+
+        /* Expertise */
+
+        .expertise {
+            padding: 55px 8%;
+            text-align: center;
+        }
+
+        .expertise h2 {
+            color: #15365b;
+            margin-bottom: 25px;
+        }
+
+        .skills {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .skill {
+            background-color: #15365b;
+            color: white;
+            padding: 15px 25px;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        /* Call To Action */
+
+        .cta {
+            background-color: #15365b;
+            color: white;
+            text-align: center;
+            padding: 50px 20px;
+        }
+
+        .cta h2 {
+            margin-bottom: 15px;
+        }
+
+        .cta p {
+            margin-bottom: 25px;
+        }
+
+        .cta a {
+            background-color: #ffc107;
+            color: #15365b;
+            text-decoration: none;
+            padding: 12px 25px;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        /* Footer */
+
+        footer {
+            background-color: #102b49;
+            color: white;
+            text-align: center;
+            padding: 30px 15px;
+        }
+
+        footer p {
+            margin: 8px 0;
+            font-size: 14px;
+        }
+
+        /* Responsive */
+
+        @media(max-width: 768px) {
+
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav {
+                text-align: center;
+                line-height: 2.5;
+            }
+
+            .about-section {
+                flex-direction: column;
+            }
+
+            .vm-card {
+                width: 100%;
+            }
+
+            .choose-card {
+                width: 100%;
+            }
+
+            .about-banner h1 {
+                font-size: 28px;
+            }
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header>
+
+        <div class="logo">
+
+            <div class="logo-icon">S</div>
+
+            <div>
+                <h3>Sunbeam Infotech</h3>
+                <small>Empowering Careers Through Technology</small>
+            </div>
+
+        </div>
+
+        <nav>
+
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="courses.html">Courses</a>
+            <a href="admission.html">Admission</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html">Login</a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- About Banner -->
+
+    <section class="about-banner">
+
+        <div>
+            <h1>About Sunbeam Institute</h1>
+
+            <p>Building Skills Today, Creating Opportunities Tomorrow</p>
+        </div>
+
+    </section>
+
+
+    <!-- About Section -->
+
+    <section class="about-section">
+
+        <div class="about-content">
+
+            <h2>Who We Are</h2>
+
+            <p>
+                Sunbeam Institute of Information Technology
+                focuses on providing quality technical education
+                and professional IT training.
+            </p>
+
+            <p>
+                Our aim is to help students develop technical
+                knowledge, practical skills and problem-solving
+                abilities required in the IT industry.
+            </p>
+
+            <p>
+                We encourage continuous learning, innovation
+                and professional growth through technology-based
+                education.
+            </p>
+
+        </div>
+
+        <div class="about-image">
+
+            <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?w=800"
+                 alt="College Campus">
+
+        </div>
+
+    </section>
+
+
+    <!-- Vision and Mission -->
+
+    <section class="vision-mission">
+
+        <div class="vm-card">
+
+            <h2>Our Vision</h2>
+
+            <p>
+                To become a leading institute in technical
+                education by developing skilled professionals
+                who can contribute to the growth of the
+                technology industry.
+            </p>
+
+        </div>
+
+
+        <div class="vm-card">
+
+            <h2>Our Mission</h2>
+
+            <p>
+                To provide quality education, practical training
+                and industry-oriented learning that helps
+                students build successful careers in the
+                IT sector.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Why Choose Us -->
+
+    <section class="choose-section">
+
+        <h2>Why Choose Us?</h2>
+
+        <div class="choose-container">
+
+            <div class="choose-card">
+
+                <div class="icon">👨‍🏫</div>
+
+                <h3>Expert Faculty</h3>
+
+                <p>
+                    Learn technical concepts with guidance
+                    from experienced trainers.
+                </p>
+
+            </div>
+
+
+            <div class="choose-card">
+
+                <div class="icon">💻</div>
+
+                <h3>Practical Learning</h3>
+
+                <p>
+                    Improve your knowledge through hands-on
+                    projects and practical exercises.
+                </p>
+
+            </div>
+
+
+            <div class="choose-card">
+
+                <div class="icon">🚀</div>
+
+                <h3>Industry Training</h3>
+
+                <p>
+                    Develop technical skills according
+                    to industry requirements.
+                </p>
+
+            </div>
+
+
+            <div class="choose-card">
+
+                <div class="icon">🎯</div>
+
+                <h3>Career Support</h3>
+
+                <p>
+                    Prepare for interviews and improve
+                    your professional skills.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Expertise -->
+
+    <section class="expertise">
+
+        <h2>Our Expertise</h2>
+
+        <div class="skills">
+
+            <div class="skill">Java Development</div>
+
+            <div class="skill">Web Development</div>
+
+            <div class="skill">Artificial Intelligence</div>
+
+            <div class="skill">Data Science</div>
+
+            <div class="skill">Software Testing</div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Call To Action -->
+
+    <section class="cta">
+
+        <h2>Ready to Build Your Career in IT?</h2>
+
+        <p>Explore our courses and take the next step towards your future.</p>
+
+        <a href="courses.html">Explore Courses</a>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <h3>Sunbeam Institute of Information Technology</h3>
+
+        <p>Address: Pune, Maharashtra, India</p>
+
+        <p>Email: info@sunbeaminfo.in</p>
+
+        <p>Phone: +91 20 2440 3695</p>
+
+        <hr style="margin: 20px 0;">
+
+        <p>© 2026 Sunbeam Institute. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+
+</html>

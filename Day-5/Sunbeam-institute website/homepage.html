@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunbeam Infotech - College Admission</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f3f6fc;
+        }
+
+        /* Header */
+
+        header {
+            background-color: #15365b;
+            color: white;
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-icon {
+            background-color: #ffc107;
+            color: #15365b;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #ffc107;
+        }
+
+        /* Welcome Section */
+
+        .banner {
+            height: 350px;
+            background:
+                linear-gradient(rgba(10, 35, 65, 0.8),
+                rgba(10, 35, 65, 0.8)),
+                url("https://images.unsplash.com/photo-1562774053-701939374585?w=1600")
+                center/cover;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+        }
+
+        .banner h1 {
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        .banner p {
+            margin-bottom: 25px;
+        }
+
+        .banner button {
+            background-color: #ffc107;
+            border: none;
+            padding: 12px 25px;
+            font-weight: bold;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        /* Courses Section */
+
+        .courses {
+            padding: 50px 8%;
+            text-align: center;
+        }
+
+        .courses h2 {
+            color: #15365b;
+            margin-bottom: 10px;
+        }
+
+        .course-container {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin-top: 35px;
+            flex-wrap: wrap;
+        }
+
+        .course-card {
+            background-color: white;
+            padding: 30px 20px;
+            width: 30%;
+            min-width: 230px;
+            border-radius: 8px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+            border-bottom: 4px solid #ffc107;
+        }
+
+        .course-card .icon {
+            font-size: 35px;
+            margin-bottom: 15px;
+        }
+
+        .course-card h3 {
+            color: #15365b;
+            margin-bottom: 12px;
+        }
+
+        .course-card p {
+            color: #666;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        /* Admission Form */
+
+        .admission {
+            background-color: #e8f0f8;
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .admission h2 {
+            color: #15365b;
+            margin-bottom: 10px;
+        }
+
+        .form-box {
+            background-color: white;
+            max-width: 550px;
+            margin: 30px auto 0;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+            text-align: left;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 7px;
+            font-weight: bold;
+            color: #15365b;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 11px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            outline: none;
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            height: 80px;
+        }
+
+        .form-box button {
+            width: 100%;
+            padding: 12px;
+            background-color: #15365b;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .form-box button:hover {
+            background-color: #245486;
+        }
+
+        /* Footer */
+
+        footer {
+            background-color: #15365b;
+            color: white;
+            text-align: center;
+            padding: 30px 15px;
+        }
+
+        footer p {
+            margin: 8px 0;
+            font-size: 14px;
+        }
+
+        /* Responsive Design */
+
+        @media (max-width: 600px) {
+
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav a {
+                margin: 0 7px;
+            }
+
+            .banner h1 {
+                font-size: 26px;
+            }
+
+            .course-card {
+                width: 100%;
+            }
+
+            .form-box {
+                padding: 20px;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header>
+
+        <div class="logo">
+            <div class="logo-icon">S</div>
+
+            <div>
+                <h3>Sunbeam Infotech</h3>
+                <small>Empowering Careers Through Technology</small>
+            </div>
+        </div>
+
+        <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="courses.html">Courses</a>
+        <a href="admission.html">Admission</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html">Login</a>
+        </nav>
+
+    </header>
+
+
+    <!-- Welcome Section -->
+
+    <section class="banner" id="home">
+
+        <div>
+            <h1>Welcome to Sunbeam Infotech</h1>
+
+            <p>
+                Build your future with quality education,
+                expert faculty and industry-oriented training.
+            </p>
+
+            <button onclick="location.href='#admission'">
+                Apply for Admission
+            </button>
+        </div>
+
+    </section>
+
+
+    <!-- Courses Section -->
+
+    <section class="courses" id="courses">
+
+        <h2>Our Courses</h2>
+
+        <p>Explore our popular undergraduate programs.</p>
+
+        <div class="course-container">
+
+            <div class="course-card">
+
+                <div class="icon">💻</div>
+
+                <h3>CDAC Courses</h3>
+
+                <p>
+                    Professional postgraduate diploma programs
+                    designed to develop advanced IT skills and
+                    prepare students for careers in the software industry.
+                </p>
+
+            </div>
+
+
+            <div class="course-card">
+
+                <div class="icon">🎓</div>
+
+                <h3>Internship Courses</h3>
+
+                <p>
+                    Gain practical industry experience through
+                    hands-on projects, technical training and
+                    real-world application development.
+                </p>
+
+            </div>
+
+
+            <div class="course-card">
+
+                <div class="icon">📊</div>
+
+                <h3>Modular Courses</h3>
+
+                <p>
+                    Learn specific technologies and programming
+                    skills through short-term, focused training
+                    programs designed for professional development.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Admission Enquiry Form -->
+
+    <section class="admission" id="admission">
+
+        <h2>Admission Enquiry</h2>
+
+        <p>Fill out the form below to enquire about admissions.</p>
+
+        <div class="form-box">
+
+            <form>
+
+                <div class="form-group">
+
+                    <label>Full Name</label>
+
+                    <input type="text"
+                           placeholder="Enter your full name"
+                           required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Email Address</label>
+
+                    <input type="email"
+                           placeholder="Enter your email"
+                           required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Phone Number</label>
+
+                    <input type="tel"
+                           placeholder="Enter your phone number"
+                           required>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Select Course</label>
+
+                    <select required>
+
+                        <option value="">-- Select a Course --</option>
+
+                        <option>CDAC Courses</option>
+
+                        <option>Internship Courses</option>
+
+                        <option>Modular Courses</option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label>Address</label>
+
+                    <textarea placeholder="Enter your address"
+                              required></textarea>
+
+                </div>
+
+
+                <button type="submit">
+                    Submit Enquiry
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer id="contact">
+
+        <h3>Sunbeam Infotech</h3>
+
+        <p>Address: Pune, Maharashtra, India</p>
+
+        <p>Email: info@sunbeaminfo.in</p>
+
+        <p>Phone: +91 20 2440 3695</p>
+
+        <hr style="margin: 20px 0;">
+
+        <p>© 2026 Sunbeam Infotech. All Rights Reserved.</p>
+
+    </footer>
+
+</body>
+</html>
