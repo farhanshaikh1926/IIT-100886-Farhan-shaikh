@@ -1,0 +1,88 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eae0fa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: white;
+    width: 550px;
+    max-width: 85%;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px #bbb;
+}
+
+h1 {
+    text-align: center;
+}
+
+.input-box, .stats {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+#taskInput {
+    flex: 1;
+    min-width: 0;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+button {
+    border: none;
+    border-radius: 8px;
+    padding: 10px 15px;
+    color: white;
+    cursor: pointer;
+}
+
+#addTask {
+    background: #7c3aed;
+}
+
+.stats p {
+    flex: 1;
+    text-align: center;
+    background: #eee;
+    padding: 12px;
+    border-radius: 8px;
+    margin: 0;
+}
+
+#taskList {
+    list-style: none;
+    padding: 0;
+}
+
+#taskList li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #f4f4f4;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
+
+#taskList li span {
+    flex: 1;
+}
+
+#taskList li button {
+    background: #dc2626;
+}
+
+#taskList li.done {
+    background: #dcfce7;
+}
+
+.done span {
+    text-decoration: line-through;
+}
